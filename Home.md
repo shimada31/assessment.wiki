@@ -6,4 +6,4 @@
 ### 制約事項
 Chrome でしか動作しません。
 
-[google](google.com)
+[こちら](Results)
